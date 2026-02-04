@@ -11,3 +11,4 @@ Aprendendo Git e Github.
   - git checkout
   - git commit
   - git push
+  - git pull
