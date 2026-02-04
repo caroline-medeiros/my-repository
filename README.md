@@ -12,3 +12,6 @@ Aprendendo Git e Github.
   - git commit
   - git push
   - git pull
+
+  # Funcionalidades Novas
+  Essa parte foi criada em uma branch!
